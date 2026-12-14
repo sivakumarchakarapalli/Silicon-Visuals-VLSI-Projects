@@ -1,0 +1,406 @@
+$date
+	Fri Oct 23 19:06:33 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module async_fifo_TB $end
+$var wire 1 ! full $end
+$var wire 1 " empty $end
+$var wire 8 # data_out [7:0] $end
+$var parameter 32 $ DATA_WIDTH $end
+$var parameter 32 % DEPTH $end
+$var reg 8 & data_in [7:0] $end
+$var reg 1 ' r_en $end
+$var reg 1 ( rclk $end
+$var reg 1 ) rrst_n $end
+$var reg 1 * w_en $end
+$var reg 1 + wclk $end
+$var reg 1 , wrst_n $end
+$var integer 32 - i [31:0] $end
+$scope module DUT $end
+$var wire 8 . data_in [7:0] $end
+$var wire 1 ' r_en $end
+$var wire 1 ( rclk $end
+$var wire 1 ) rrst_n $end
+$var wire 1 * w_en $end
+$var wire 1 + wclk $end
+$var wire 4 / wgray_next [3:0] $end
+$var wire 1 , wrst_n $end
+$var wire 4 0 wgray_sync [3:0] $end
+$var wire 4 1 wgray [3:0] $end
+$var wire 4 2 wbin_next [3:0] $end
+$var wire 4 3 wbin [3:0] $end
+$var wire 4 4 rgray_sync [3:0] $end
+$var wire 4 5 rgray [3:0] $end
+$var wire 4 6 rbin [3:0] $end
+$var wire 8 7 mem_data [7:0] $end
+$var wire 1 ! full $end
+$var wire 1 " empty $end
+$var parameter 32 8 ADDR_WIDTH $end
+$var parameter 32 9 DATA_WIDTH $end
+$var parameter 32 : DEPTH $end
+$var reg 8 ; data_out [7:0] $end
+$scope module MEM $end
+$var wire 8 < data_in [7:0] $end
+$var wire 8 = data_out [7:0] $end
+$var wire 3 > raddr [2:0] $end
+$var wire 3 ? waddr [2:0] $end
+$var wire 1 + wclk $end
+$var wire 1 @ wr_en $end
+$var parameter 32 A ADDR_WIDTH $end
+$var parameter 32 B DATA_WIDTH $end
+$var parameter 32 C DEPTH $end
+$upscope $end
+$scope module RP $end
+$var wire 1 " empty $end
+$var wire 1 ' r_en $end
+$var wire 1 ( rclk $end
+$var wire 4 D rgray_next [3:0] $end
+$var wire 1 ) rrst_n $end
+$var wire 4 E rbin_next [3:0] $end
+$var parameter 32 F ADDR_WIDTH $end
+$var reg 4 G rbin [3:0] $end
+$var reg 4 H rgray [3:0] $end
+$upscope $end
+$scope module SYNC_R $end
+$var wire 1 + clk $end
+$var wire 4 I gray_in [3:0] $end
+$var wire 1 , rst_n $end
+$var parameter 32 J ADDR_WIDTH $end
+$var reg 4 K gray_out [3:0] $end
+$var reg 4 L sync1 [3:0] $end
+$upscope $end
+$scope module SYNC_W $end
+$var wire 1 ( clk $end
+$var wire 1 ) rst_n $end
+$var wire 4 M gray_in [3:0] $end
+$var parameter 32 N ADDR_WIDTH $end
+$var reg 4 O gray_out [3:0] $end
+$var reg 4 P sync1 [3:0] $end
+$upscope $end
+$scope module WP $end
+$var wire 1 ! full $end
+$var wire 1 * w_en $end
+$var wire 1 + wclk $end
+$var wire 4 Q wgray_next [3:0] $end
+$var wire 1 , wrst_n $end
+$var wire 4 R wbin_next [3:0] $end
+$var parameter 32 S ADDR_WIDTH $end
+$var reg 4 T wbin [3:0] $end
+$var reg 4 U wgray [3:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b11 S
+b11 N
+b11 J
+b11 F
+b1000 C
+b1000 B
+b11 A
+b1000 :
+b1000 9
+b11 8
+b1000 %
+b1000 $
+$end
+#0
+$dumpvars
+b0 U
+b0 T
+b0 R
+b0 Q
+b0 P
+b0 O
+b0 M
+b0 L
+b0 K
+b0 I
+b0 H
+b0 G
+b0 E
+b0 D
+0@
+b0 ?
+b0 >
+bx =
+b0 <
+b0 ;
+bx 7
+b0 6
+b0 5
+b0 4
+b0 3
+b0 2
+b0 1
+b0 0
+b0 /
+b0 .
+bx -
+0,
+0+
+0*
+0)
+0(
+0'
+b0 &
+b0 #
+1"
+0!
+$end
+#10000
+1+
+#14000
+1(
+#20000
+0+
+#28000
+0(
+#30000
+1+
+#40000
+0+
+#42000
+1(
+#50000
+1+
+#56000
+0(
+#60000
+0+
+#70000
+1+
+1(
+#80000
+0+
+#84000
+0(
+#90000
+1+
+#98000
+1(
+#100000
+1,
+0+
+#110000
+1+
+#112000
+0(
+#120000
+0+
+#126000
+1(
+#130000
+1+
+#140000
+0+
+0(
+#150000
+1+
+#154000
+1(
+#160000
+0+
+#168000
+0(
+#170000
+1+
+#180000
+0+
+#182000
+1(
+#190000
+1+
+#196000
+0(
+#200000
+0+
+#210000
+1+
+1(
+#220000
+0+
+#224000
+1)
+0(
+#230000
+1+
+#238000
+1(
+#240000
+0+
+#250000
+1+
+#252000
+0(
+#260000
+0+
+#266000
+1(
+#270000
+1+
+#280000
+b0 -
+0+
+0(
+#290000
+1+
+#294000
+1(
+#300000
+b1 /
+b1 Q
+b1 2
+1@
+b1 R
+b1 -
+b10000 &
+b10000 .
+b10000 <
+1*
+0+
+#308000
+0(
+#310000
+b11 Q
+b1 ?
+b11 /
+b10000 7
+b10000 =
+b1 1
+b1 M
+b1 U
+b10 R
+b10 2
+b1 3
+b1 T
+1+
+#320000
+b10 -
+b10001 &
+b10001 .
+b10001 <
+0+
+#322000
+b1 P
+1(
+#330000
+b10 Q
+b10 ?
+b10 /
+b11 1
+b11 M
+b11 U
+b11 R
+b11 2
+b10 3
+b10 T
+1+
+#336000
+0(
+#340000
+b11 -
+b10010 &
+b10010 .
+b10010 <
+0+
+#350000
+b110 Q
+b11 ?
+b110 /
+b10 1
+b10 M
+b10 U
+b100 R
+b100 2
+b11 3
+b11 T
+0"
+b1 0
+b1 O
+b11 P
+1+
+1(
+#360000
+b100 -
+b10011 &
+b10011 .
+b10011 <
+0+
+#364000
+0(
+#370000
+b111 Q
+b100 ?
+b111 /
+b110 1
+b110 M
+b110 U
+b101 R
+b101 2
+b100 3
+b100 T
+1+
+#378000
+b11 0
+b11 O
+b110 P
+1(
+#380000
+b101 -
+b10100 &
+b10100 .
+b10100 <
+0+
+#390000
+b101 Q
+b101 ?
+b101 /
+b111 1
+b111 M
+b111 U
+b110 R
+b110 2
+b101 3
+b101 T
+1+
+#392000
+0(
+#400000
+b110 -
+b10101 &
+b10101 .
+b10101 <
+0+
+#406000
+b110 0
+b110 O
+b111 P
+1(
+#410000
+b100 Q
+b110 ?
+b100 /
+b101 1
+b101 M
+b101 U
+b111 R
+b111 2
+b110 3
+b110 T
+1+
+#420000
+b111 -
+b10110 &
+b10110 .
+b10110 <
+0+
+0(
+#430000

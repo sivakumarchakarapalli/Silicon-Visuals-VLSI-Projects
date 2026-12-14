@@ -1,0 +1,15 @@
+VCD info: dumpfile async_fifo.vcd opened for output.
+t=0  full=0  w_en=0  wbin=0  wgray_next=0000  rgray_sync=0000
+t=310000  write 10 into slot 0
+t=330000  write 11 into slot 1
+t=350000  write 12 into slot 2
+t=370000  write 13 into slot 3
+t=390000  write 14 into slot 4
+t=410000  write 15 into slot 5
+t=430000  write 16 into slot 6
+t=430000  full=1  w_en=1  wbin=7  wgray_next=1100  rgray_sync=0000
+t=430000  full=0  w_en=1  wbin=7  wgray_next=0011  rgray_sync=0000
+t=430000  full=1  w_en=1  wbin=7  wgray_next=1100  rgray_sync=0000
+t=430000  full=0  w_en=1  wbin=7  wgray_next=0011  rgray_sync=0000
+full toggled 100000 times at t=430000 ns without time advancing: combinational loop
+probe.v:17: $finish called at 430000 (1ps)
